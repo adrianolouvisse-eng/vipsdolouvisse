@@ -1,0 +1,74 @@
+{
+  "titulo": "Vips do Louvisse",
+  "bio": "Agenda, listas VIP, lotes e cupons atualizados no Rio de Janeiro.",
+  "destaque_titulo": "Réveillon Rio 2027",
+  "destaque_texto": "Virada, open bar, listas VIP e cupons ativos no Rio.",
+  "instagram": "https://instagram.com/adriano_louvisse",
+  "whatsapp": "https://api.whatsapp.com/send?phone=5521988704770",
+  "links": [
+    {
+      "nome": "Reveillon Cheers 2027 (cod Desconto LOUVISSE ja aplicado)",
+      "url": "https://comissario.q2ingressos.com.br/?id=QRMHnmoQ",
+      "data": "31/12/2026",
+      "local": "Rio de Janeiro",
+      "tipo": "DESCONTO",
+      "cupom": "LOUVISSE"
+    },
+    {
+      "nome": "Réveillon Virada Delas | VIP do Adriano até 23h",
+      "url": "https://www.sympla.com.br/evento/reveillon-virada-delas--vista-para-baia-e-acesso-a-copa/3686140?token=5d1aa845b982429d5e5144166f7bb107",
+      "data": "31/12/2026",
+      "local": "Vista para a Baía",
+      "tipo": "VIP",
+      "cupom": ""
+    },
+    {
+      "nome": "Réveillon Ciclos - Edifício Touring",
+      "url": "https://guedder.com/evento/reveillonciclos?cupom=ADRIANO",
+      "data": "31/12/2026",
+      "local": "Edifício Touring",
+      "tipo": "DESCONTO",
+      "cupom": "ADRIANO"
+    },
+    {
+      "nome": "FESTA RARO",
+      "url": "https://comissario.q2ingressos.com.br/?id=QRMHnmoQ",
+      "data": "01/01/2027",
+      "local": "Rio de Janeiro",
+      "tipo": "DESCONTO",
+      "cupom": "LOUVISSE"
+    },
+    {
+      "nome": "RIO FOLIA COM IVETE SANGALO",
+      "url": "https://comissario.q2ingressos.com.br/?id=QRMHnmoQ",
+      "data": "02/01/2027",
+      "local": "Rio de Janeiro",
+      "tipo": "DESCONTO",
+      "cupom": "LOUVISSE"
+    },
+    {
+      "nome": "Roda Sambay | VIP do Adriano até 21h",
+      "url": "https://guedder.com/evento/sambay0301-20261218132633/lote/vipdoadrianoate21h?load-public=true",
+      "data": "03/01/2027",
+      "local": "Terrasse Rio",
+      "tipo": "VIP",
+      "cupom": ""
+    },
+    {
+      "nome": "S.O.S | SOUND OF SUNSET - MOCHAKK",
+      "url": "https://comissario.q2ingressos.com.br/?id=QRMHnmoQ",
+      "data": "03/01/2027",
+      "local": "Rio de Janeiro",
+      "tipo": "DESCONTO",
+      "cupom": "LOUVISSE"
+    },
+    {
+      "nome": "Grupo WhatsApp VIPs",
+      "url": "https://chat.whatsapp.com/CohwZUXL6cs6MdHCXzK8KC",
+      "data": "Sempre ativo",
+      "local": "Comunidade",
+      "tipo": "GRUPO",
+      "cupom": ""
+    }
+  ]
+}
